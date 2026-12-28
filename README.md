@@ -9,52 +9,124 @@
   <a href="https://codolio.com/profile/punhaniabhi"><img src="https://img.shields.io/badge/Codolio-1b1d22?style=for-the-badge&logo=codeforces&logoColor=f3f2ec" alt="Codolio" /></a>
 </p>
 
-```console
-$ cat now.txt
-AI Resident at Ema. Electrical Engineering at IIT (BHU), class of 2027.
+---
 
-$ cat before.txt
-Amazon                SDE Intern             Spark and FAISS recommendations in under 10 minutes
-Learning Equality     Google Summer of Code  an offline-first assessment editor
-KubeStellar (CNCF)    IFOS Intern            multi-cluster Kubernetes
-```
+<h2 align="center">⚡️ Featured Projects</h2>
+<div align="center">
 
-## `~/from-scratch`
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://punhani.site/#ownmail"><img src="https://img.shields.io/badge/-ownmail-f0b840?style=for-the-badge" alt="ownmail" /></a>
+      <br><sub>My own mail server, SMTP to encrypted vault. Try to fool the demo.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Abhishek-Punhani/redis-go"><img src="https://img.shields.io/badge/-redis--go-red?style=for-the-badge" alt="redis-go" /></a>
+      <br><sub>Redis from scratch: streams, transactions, pub/sub, replication.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Abhishek-Punhani/git-cpp"><img src="https://img.shields.io/badge/-git--cpp-orange?style=for-the-badge" alt="git-cpp" /></a>
+      <br><sub>Git's object store, rebuilt in C++.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/Abhishek-Punhani/shell-cpp"><img src="https://img.shields.io/badge/-shell--cpp-2f50d8?style=for-the-badge" alt="shell-cpp" /></a>
+      <br><sub>A Unix shell with pipes, redirection, history and tab completion.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Abhishek-Punhani/agentinvest"><img src="https://img.shields.io/badge/-AgentInvest-green?style=for-the-badge" alt="AgentInvest" /></a>
+      <br><sub>Quant research and trading for 500+ symbols, under 100 ms.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://abhishek-punhani.github.io/onceenv/"><img src="https://img.shields.io/badge/-onceenv-blueviolet?style=for-the-badge" alt="onceenv" /></a>
+      <br><sub>Set a secret once, use it in every project and cluster.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://abhishek-punhani.github.io/lyric-captions/"><img src="https://img.shields.io/badge/-Lyric%20Captions-1DB954?style=for-the-badge" alt="Lyric Captions" /></a>
+      <br><sub>Live Spotify lyrics in an island over your other Mac apps.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Abhishek-Punhani/mercy-house"><img src="https://img.shields.io/badge/-Mercy%20House-crimson?style=for-the-badge" alt="Mercy House" /></a>
+      <br><sub>A murder mystery for AI detectives. Lucky guesses score zero.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://abhishek-punhani.github.io/sshlink/"><img src="https://img.shields.io/badge/-sshlink-teal?style=for-the-badge" alt="sshlink" /></a>
+      <br><sub>Pair two computers with a six-digit code, SSH in one click.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/Abhishek-Punhani/Ghar"><img src="https://img.shields.io/badge/-Ghar-b5651d?style=for-the-badge" alt="Ghar" /></a>
+      <br><sub>An AI interior designer you talk to on a video call.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Abhishek-Punhani/Shravya"><img src="https://img.shields.io/badge/-Shravya-ff7a18?style=for-the-badge" alt="Shravya" /></a>
+      <br><sub>Real-time chat with groups, voice notes and video calls.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Abhishek-Punhani/MetaBet"><img src="https://img.shields.io/badge/-Metabet-2ea44f?style=for-the-badge" alt="Metabet" /></a>
+      <br><sub>Dice, Mines and Plinko against a smart contract.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/Abhishek-Punhani/productUI_Dream11"><img src="https://img.shields.io/badge/-Product%20UI%20Dream11-blueviolet?style=for-the-badge" alt="Product UI Dream11" /></a>
+      <br><sub>AI help for picking fantasy teams. Inter IIT 13.0.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Abhishek-Punhani/SkySync"><img src="https://img.shields.io/badge/-Skysync-blue?style=for-the-badge" alt="Skysync" /></a>
+      <br><sub>Cloud file storage, built with Laravel and Vue.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Aditya-ad48/NovaChat"><img src="https://img.shields.io/badge/-NovaChat-00a3c4?style=for-the-badge" alt="NovaChat" /></a>
+      <br><sub>An AI agent that finds insights in enterprise call transcripts.</sub>
+    </td>
+  </tr>
+</table>
 
-I love designing systems, and the best way I know to understand one is to write it myself.
+<a href="https://punhani.site/#work"><b>See them move on punhani.site →</b></a>
+</div>
 
-| | |
-|:--|:--|
-| **[redis-go](https://github.com/Abhishek-Punhani/redis-go)** | The Redis protocol, streams, sorted sets, transactions, pub/sub, persistence and replication |
-| **[git-cpp](https://github.com/Abhishek-Punhani/git-cpp)** | Git's object store: files and folders saved under the hash of what's inside them |
-| **[shell-cpp](https://github.com/Abhishek-Punhani/shell-cpp)** | A Unix shell with quoting, pipes, redirection, history and tab completion |
-| **[ownmail](https://punhani.site/#ownmail)** | A mail server, from the first SMTP greeting to an encrypted vault. Try to fool the demo |
+---
 
-## `~/projects`
+<h2 align="center">🧑‍💻 Skills & Expertise</h2>
+<div align="center">
 
-| | |
-|:--|:--|
-| **[AgentInvest](https://github.com/Abhishek-Punhani/agentinvest)** | Quant research and trading for 500+ symbols, from price to decision in under 100 ms |
-| **[onceenv](https://abhishek-punhani.github.io/onceenv/)** | Set a secret once and use it in every project, with your team, and in every Kubernetes cluster |
-| **[Lyric Captions](https://abhishek-punhani.github.io/lyric-captions/)** | Live Spotify lyrics in an island over your other Mac apps |
-| **[Mercy House](https://github.com/Abhishek-Punhani/mercy-house)** | A murder mystery for AI detectives, where a lucky guess scores zero |
-| **[sshlink](https://abhishek-punhani.github.io/sshlink/)** | Pair two computers with a six-digit code, then SSH in one click |
-| **[Ghar](https://github.com/Abhishek-Punhani/Ghar)** | An AI interior designer you talk to on a video call |
-| **[Shravya](https://github.com/Abhishek-Punhani/Shravya)** | Real-time chat with groups, voice notes and video calls |
-| **[MetaBet](https://github.com/Abhishek-Punhani/MetaBet)** | Dice, Mines and Plinko against a smart contract |
+<strong>Programming Languages</strong><br>
+<img src="https://skillicons.dev/icons?i=go,ts,js,python,cpp,rust,bash" alt="go, ts, js, python, cpp, rust, bash" />
+<br><br>
 
-[See them move on punhani.site →](https://punhani.site/#work)
+<strong>Technologies & Tools</strong><br>
+<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,kafka,terraform,aws,git,github,react,nextjs,vue,fastapi,flask,django,express&perline=8" alt="linux, docker, kubernetes, kafka, terraform, aws, git, github, react, nextjs, vue, fastapi, flask, django, express" />
+<br><br>
 
-## `~/tools`
+<strong>Databases & CS Fundamentals</strong><br>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis" alt="postgres, mongodb, redis" />
+<br>
+System Design • Data Structures & Algorithms • Operating Systems • Networks • OOPS
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,ts,python,cpp,rust,bash,nextjs,vue,fastapi,express,postgres,mongodb,redis,kafka,kubernetes,docker,terraform,aws,linux,git&perline=10" alt="Go, TypeScript, Python, C++, Rust, Bash, Next.js, Vue, FastAPI, Express, PostgreSQL, MongoDB, Redis, Kafka, Kubernetes, Docker, Terraform, AWS, Linux, Git" />
-</p>
+</div>
 
-## `~/contributions`
+---
+
+<h2 align="center">📈 GitHub Stats</h2>
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=abhishek-punhani&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile views" />
+<br><br>
+<img src="https://streak-stats.demolab.com/?user=Abhishek-Punhani&background=1B1D22&hide_border=true&border_radius=12&ring=F0B840&fire=F0B840&currStreakNum=F3F2EC&sideNums=F3F2EC&currStreakLabel=F0B840&sideLabels=F0B840&dates=A9ADB8&stroke=3A3D46" alt="GitHub contributions and streaks" />
+
+</div>
 
 <p align="center"> <img src="https://github.com/Abhishek-Punhani/Abhishek-Punhani/blob/output/github-contribution-grid-snake.svg" alt="github contribution grid snake animation" /> </p>
 
+---
+
+<h2 align="center">✨ About</h2>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abhishek-punhani&label=Profile%20Views&color=2f50d8&style=for-the-badge" alt="Profile views" />
+Driven by curiosity and a passion for product engineering, I build platforms that scale, delight, and solve real problems.<br>
+I love designing systems, and the best way I know to understand one is to write it from scratch.
 </p>
