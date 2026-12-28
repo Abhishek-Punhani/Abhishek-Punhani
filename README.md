@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://punhani.site"><img src="assets/header.svg" width="100%" alt="Abhishek Punhani. I build software that works offline, keeps secrets, sings along and solves murders." /></a>
+  <a href="https://punhani.site"><img src="https://github.com/Abhishek-Punhani/Abhishek-Punhani/blob/output/banner.svg" width="100%" alt="Abhishek Punhani. I build software that works offline, keeps secrets, sings along and solves murders." /></a>
 </p>
 
 <p align="center">
