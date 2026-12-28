@@ -40,6 +40,14 @@ jobs:
         env:
            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      # The banner at the top of the README, with a fresh GitHub grade in it.
+      - name: Put the grade in the banner
+        run: |
+          sudo chown -R "$USER" dist
+          node scripts/grade.mjs assets/header.svg dist/banner.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Show build status
         run: git status
 
