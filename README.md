@@ -17,9 +17,19 @@
 <table>
   <tr>
     <td align="center" width="33%">
+      <a href="https://github.com/Abhishek-Punhani/agentinvest"><img src="https://img.shields.io/badge/-AgentInvest-green?style=for-the-badge" alt="AgentInvest" /></a>
+      <br><sub>Quant research and trading for 500+ symbols, under 100 ms.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://abhishek-punhani.github.io/onceenv/"><img src="https://img.shields.io/badge/-onceenv-blueviolet?style=for-the-badge" alt="onceenv" /></a>
+      <br><sub>Set a secret once, use it in every project and cluster.</sub>
+    </td>
+    <td align="center" width="33%">
       <a href="https://punhani.site/#ownmail"><img src="https://img.shields.io/badge/-ownmail-f0b840?style=for-the-badge" alt="ownmail" /></a>
       <br><sub>My own mail server, SMTP to encrypted vault. Try to fool the demo.</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="33%">
       <a href="https://github.com/Abhishek-Punhani/redis-go"><img src="https://img.shields.io/badge/-redis--go-red?style=for-the-badge" alt="redis-go" /></a>
       <br><sub>Redis from scratch: streams, transactions, pub/sub, replication.</sub>
@@ -28,19 +38,9 @@
       <a href="https://github.com/Abhishek-Punhani/git-cpp"><img src="https://img.shields.io/badge/-git--cpp-orange?style=for-the-badge" alt="git-cpp" /></a>
       <br><sub>Git's object store, rebuilt in C++.</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="33%">
       <a href="https://github.com/Abhishek-Punhani/shell-cpp"><img src="https://img.shields.io/badge/-shell--cpp-2f50d8?style=for-the-badge" alt="shell-cpp" /></a>
       <br><sub>A Unix shell with pipes, redirection, history and tab completion.</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/Abhishek-Punhani/agentinvest"><img src="https://img.shields.io/badge/-AgentInvest-green?style=for-the-badge" alt="AgentInvest" /></a>
-      <br><sub>Quant research and trading for 500+ symbols, under 100 ms.</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://abhishek-punhani.github.io/onceenv/"><img src="https://img.shields.io/badge/-onceenv-blueviolet?style=for-the-badge" alt="onceenv" /></a>
-      <br><sub>Set a secret once, use it in every project and cluster.</sub>
     </td>
   </tr>
   <tr>
@@ -64,25 +64,25 @@
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/Abhishek-Punhani/Shravya"><img src="https://img.shields.io/badge/-Shravya-ff7a18?style=for-the-badge" alt="Shravya" /></a>
-      <br><sub>Real-time chat with groups, voice notes and video calls.</sub>
+      <br><sub>AI-powered content curation platform—discover what moves you.</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/Abhishek-Punhani/MetaBet"><img src="https://img.shields.io/badge/-Metabet-2ea44f?style=for-the-badge" alt="Metabet" /></a>
-      <br><sub>Dice, Mines and Plinko against a smart contract.</sub>
+      <br><sub>Sports prediction engine with real-time analytics & ML.</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
       <a href="https://github.com/Abhishek-Punhani/productUI_Dream11"><img src="https://img.shields.io/badge/-Product%20UI%20Dream11-blueviolet?style=for-the-badge" alt="Product UI Dream11" /></a>
-      <br><sub>AI help for picking fantasy teams. Inter IIT 13.0.</sub>
+      <br><sub>Next-gen fantasy sports UI, blazing fast & interactive.</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/Abhishek-Punhani/SkySync"><img src="https://img.shields.io/badge/-Skysync-blue?style=for-the-badge" alt="Skysync" /></a>
-      <br><sub>Cloud file storage, built with Laravel and Vue.</sub>
+      <br><sub>Lightning-fast file sync & secure cloud storage solutions.</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/Aditya-ad48/NovaChat"><img src="https://img.shields.io/badge/-NovaChat-00a3c4?style=for-the-badge" alt="NovaChat" /></a>
-      <br><sub>An AI agent that finds insights in enterprise call transcripts.</sub>
+      <a href="https://github.com/Abhishek-Punhani/dream11_backend"><img src="https://img.shields.io/badge/-Dream11%20Backend-red?style=for-the-badge" alt="Dream11 Backend" /></a>
+      <br><sub>High-performance backend powering Dream11’s core experience.</sub>
     </td>
   </tr>
 </table>
